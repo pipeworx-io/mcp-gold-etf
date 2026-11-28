@@ -1,0 +1,23 @@
+[
+  {
+    "name": "gld_holdings",
+    "description": "Daily physical gold held by SPDR Gold Shares (GLD), the largest gold ETF: tonnes and ounces of gold in the trust, net asset value per share, closing price, premium or discount of the fund mid-point to its indicative value (as the sponsor reports it), share volume and total net assets, one row per trading day, newest first. Defaults to the latest 10 trading days; pass from/to for a date range. Use for \"how many tonnes of gold does GLD hold\", \"GLD gold holdings last 10 days\", gold ETF inflows and outflows (a falling tonnes figure is redemptions). Keyless; sourced live from the fund sponsor, World Gold Trust Services. Trading days only: weekends and US holidays have no row.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "days": {
+          "type": "number",
+          "description": "How many of the latest trading days to return, default 10, max 400. Ignored when from or to is given."
+        },
+        "from": {
+          "type": "string",
+          "description": "Start date, YYYY-MM-DD, inclusive."
+        },
+        "to": {
+          "type": "string",
+          "description": "End date, YYYY-MM-DD, inclusive. Default: the latest day published."
+        }
+      }
+    }
+  }
+]

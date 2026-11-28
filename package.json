@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-gold-etf",
+  "version": "0.1.0",
+  "description": "Gold ETF holdings: the physical gold held by SPDR Gold Shares (GLD), the largest gold-backed ETF, as the fund's sponsor reports it each trading day: tonnes and ounces of gold in the trust, net asset value, closing price, premium/discount and share volume.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-gold-etf": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "gold-etf"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-gold-etf.git"
+  },
+  "mcpName": "io.github.pipeworx-io/gold-etf",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "gold-etf",
+    "gatewaySlug": "gold-etf",
+    "sourceHash": "v1-b86ed20c5ca3744d8229eae2b217448f3739f526bf7d5c6924429a78d6f1efc8",
+    "sourceCommit": "a8129f688e69ef6d95a8b901ff55f05548d196ea"
+  }
+}
